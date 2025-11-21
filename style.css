@@ -1,0 +1,167 @@
+p {
+    margin: 20px 0;
+    font-weight: bold;
+    color: blue;
+}
+
+/* ========================== */
+/*   EXO 01 : Deplacement     */
+/* ========================== */
+
+
+.carre {
+    width: 50px;
+    height: 50px;
+    background-color: aquamarine;
+    position: relative;
+    animation: deplacement 2s infinite alternate;
+}
+
+@keyframes deplacement {
+    from {
+        left: 0;
+    }
+    to {
+        left: 300px;
+    }
+}
+
+/* ========================== */
+/*   EXO 02 : Rotation        */
+/* ========================== */
+
+.roue {
+    width: 100px;
+    height: 100px;
+    background-color: coral;
+    border-radius: 50%;
+    animation: rotation 5s linear infinite;
+}
+
+@keyframes rotation {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ========================== */
+/*   EXO 03 : Clignotement    */
+/* ========================== */
+
+.clignote {
+    color: green;
+    animation: clignotement 2s infinite;
+}
+
+@keyframes clignotement {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ========================== */
+/*   EXO 04 : Dégradé animé   */
+/* ========================== */
+
+.degrade {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(250deg, #007bff, #fe0000);
+    background-size: 400% 400%;
+    animation: degradeAnime 10s ease infinite;
+}
+
+@keyframes degradeAnime {
+0% {
+    background-position: 0% 50%;
+}
+50% {
+    background-position: 100% 50%;
+}
+100% {
+    background-position: 0% 50%;
+}
+}
+
+/* ========================== */
+/*   EXO 05 : Balle           */
+/* ========================== */
+
+.balle {
+    width: 50px;
+    height: 50px;
+    background-color: chocolate;
+    border-radius: 50%;
+    position: relative;
+    animation: mouvementComplexe 4s infinite;
+}
+
+@keyframes mouvementComplexe {
+    0% {
+        top: 0;
+        left: 0;
+    }
+    25% {
+        top: 0px;
+        left: 100px;
+    }
+    50% {
+        top: -100px;
+        left: 50px;
+    }
+    75% {
+        top: -100px;
+        left: 0px;
+    }
+    100% {
+        top: 0;
+        left: 0;
+    }
+}
+
+/* ========================== */
+/*   EXO 06 : Flip Carte      */
+/* ========================== */
+
+.carte-conteneur {
+    perspective: 1000px;
+    height: 500px;
+}
+
+.carte {
+    width: 300px;
+    height: 200px;
+    position: relative;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.carte-conteneur:hover .carte {
+    transform: rotateY(180deg);
+}
+
+.face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+}
+
+.arriere {
+    transform: rotateY(180deg);
+}
+
+/* ============================== */
+/*   EXO 07 : Machine à écrire    */
+/* ============================== */
+
+.machine
